@@ -1,0 +1,116 @@
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Exerc&#195;&#173;cio 3</title>
+  </head>
+  <body>
+    <h1>Quest&#195;&#163;o 1 - Validar Texto Obrigat&#195;&#179;rio</h1>
+    <form action="#" onsubmit="return validarCampoTextoObrigatorio('texto')">
+      Texto: <input type="text" id="texto" /><br/>
+      <input type="submit" value="Enviar" />
+    </form>
+    <hr/>
+    
+    <h1>Quest&#195;&#163;o 2 - Min e Max </h1>
+    <form action="#" onsubmit="return validarCampoTextoTamanho('termos')">
+      Aceita os termos:<input type="text" id="campoTexto" name="campoTexto" /><br/>
+
+      <input type="submit" value="Enviar" />
+    </form>
+    <hr/>
+
+
+
+    <h1>Quest&#195;&#163;o 3 - Validação de Número Inteiro Positivo</h1>
+    <form action="#" onsubmit="return validarCampoCheckbox('termos')">
+      Aceita os termos: <input type="checkbox" id="termos" /><br/>
+      <input type="submit" value="Enviar" />
+    </form>
+    <hr/>
+
+
+    <h1>Quest&#195;&#163;o 4 - Formulário com Combobox &#195;&#179;</h1>
+      <form>
+        <label for="opcao">Escolha uma cor:</label><br>
+        <select id="opcao" name="opcao" required>
+            <option value="">-- Selecione uma cor --</option>
+            <option value="vermelho">Vermelho</option>
+            <option value="azul">Azul</option>
+            <option value="verde">Verde</option>
+        </select><br><br>
+
+        <button type="button" onclick="verificarSelecao()">Verificar</button>
+    </form>
+    <hr/>
+
+
+
+    <h1>Quest&#195;&#163;o 5 - Validar CheckBox</h1>
+    <form action="#" onsubmit="return validarCampoCheckbox('termos')">
+      Aceita os termos: <input type="checkbox" id="termos" /><br/>
+      <input type="submit" value="Enviar" />
+    </form>
+    <hr/>
+
+
+
+
+    <h1> Quest&#195;&#163;o 6 - Escolha suas linguagens favoritas</h1>
+    <form>
+        <label><input type="checkbox" name="linguagem" value="javascript"> JavaScript</label><br>
+        <label><input type="checkbox" name="linguagem" value="python"> Python</label><br>
+        <label><input type="checkbox" name="linguagem" value="java"> Java</label><br>
+        <label><input type="checkbox" name="linguagem" value="csharp"> C#</label><br>
+        <label><input type="checkbox" name="linguagem" value="php"> PHP</label><br><br>
+
+        <button type="button" onclick="contarCheckboxes()">Contar Selecionados</button>
+    </form>
+    <hr/>
+
+
+
+    <h1>Quest&#195;&#163;o 7 - Escolha seu gênero:</h1>
+
+    <form>
+        <label><input type="radio" name="genero" value="masculino"> Masculino</label><br>
+        <label><input type="radio" name="genero" value="feminino"> Feminino</label><br>
+        <label><input type="radio" name="genero" value="outro"> Outro</label><br><br>
+
+        <button type="button" onclick="verificarRadio()">Verificar</button>
+    </form>
+    <hr/>
+
+
+
+
+    <h1>Quest&#195;&#163;o 8 - Cadastro de Usuário</h1>
+
+    <form onsubmit="return validarFormulario(event)">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="login">Login:</label><br>
+        <input type="text" id="login" name="login" required><br><br>
+
+        <label for="senha">Senha:</label><br>
+        <input type="password" id="senha" name="senha" required><br><br>
+
+        <input type="submit" value="Cadastrar">
+    </form>
+    <hr/>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    <script src="scripts.js" type="text/javascript"></script>
+  </body>
+</html>
